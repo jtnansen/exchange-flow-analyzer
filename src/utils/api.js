@@ -50,7 +50,7 @@ export async function fetchTokens(filters) {
   }
 
   // Use local proxy (works in both dev and prod)
-  const response = await fetch('/api/nansen/api/v1/token-screener', {
+  const response = await fetch('/api/nansen/token-screener', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json'
@@ -114,7 +114,7 @@ export async function fetchExchangeFlows(chain, tokenAddress, timeDays) {
   };
 
   // Use local proxy (works in both dev and prod)
-  const response = await fetch('/api/nansen/api/v1/tgm/flows', {
+  const response = await fetch('/api/nansen/flows', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json'
